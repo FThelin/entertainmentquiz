@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Entertainment quiz</title>
+  </head>
+  <body>
+    <h1>Entertainment Quiz</h1>
+    <div class="options">
+      <select id="category-select">
+        <option value="11">Movies</option>
+        <option value="14">TV-Series</option>
+        <option value="12">Music</option>
+        <option value="15">Video Games</option>
+      </select>
+      <select id="difficulty-select">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+      <button class="next-question">Starta spel</button>
+    </div>
+    <h3 class="question"></h3>
+    <ul class="answers"></ul>
+    <p class="score">Score: <span>0</span></p>
+    <p class="turns">Turns: <span>0</span></p>
+  </body>
+</html>
