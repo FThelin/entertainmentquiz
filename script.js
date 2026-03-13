@@ -6,6 +6,7 @@ const questionText = document.querySelector(".question");
 const answersList = document.querySelector(".answers");
 const scoreText = document.querySelector(".score span");
 const turnsText = document.querySelector(".turns span");
+const winningText = document.querySelector(".winning");
 
 let score = 0;
 let turns = 0;
@@ -92,6 +93,15 @@ function calculateScore(difficulty) {
   scoreText.textContent = score.toString();
   turns++;
   turnsText.textContent = turns.toString();
+
+  if (score > 10) {
+    gameOver();
+  }
+
+  if (score === 10) {
+    winningText.textContent = "DU VANN";
+    gameOver();
+  }
 }
 
 function gameOver() {
